@@ -2,7 +2,7 @@
 import { GoogleGenAI, Modality } from "@google/genai";
 import { Task, TaskStatus, Character, VoiceName, Attachment } from '../types';
 
-const apiKey = process.env.API_KEY;
+const apiKey = import.meta.env.VITE_API_KEY;
 const ai = apiKey ? new GoogleGenAI({ apiKey }) : null;
 
 // --- RATE LIMITING (Token Bucket Algorithm - Spec 10.2.1) ---

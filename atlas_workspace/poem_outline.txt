@@ -1,0 +1,15 @@
+Poem Structural Outline:
+
+1.  **Number of Stanzas:** 4
+2.  **Lines per Stanza:** Approximately 4 lines
+3.  **Total Lines:** Approximately 16 lines
+
+**Logical Progression of Ideas:**
+
+*   **Stanza 1 (Introduction):** Introduce the central theme, image, or initial feeling. Establish the setting or core concept.
+
+*   **Stanza 2 (Development):** Expand on the theme. Add sensory details, delve deeper into the initial idea, or explore its immediate context.
+
+*   **Stanza 3 (Shift/Turning Point):** Introduce a contrasting idea, a complication, a question, or a shift in perspective. This stanza should provide a pivot or a new layer of meaning.
+
+*   **Stanza 4 (Conclusion/Resolution):** Offer a resolution to the introduced shift, a final reflection, or a new understanding of the initial theme, bringing the poem to a resonant close.
